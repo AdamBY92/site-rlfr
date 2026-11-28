@@ -1,6 +1,6 @@
 {
-  "date_rotation": "2026-11-27T00:00:00.000Z",
-  "prochaine_rotation": "2026-11-28T00:00:00.000Z",
+  "date_rotation": "2026-11-28T00:00:00.000Z",
+  "prochaine_rotation": "2026-11-29T00:00:00.000Z",
   "items": [
     {
       "nom": "Nomster",
@@ -15,121 +15,121 @@
       "type": "Black Market Animated Decal"
     },
     {
-      "nom": "Ice Age",
+      "nom": "Flamethrower",
+      "prix": 0,
+      "image": null,
+      "type": "Rocket Boost"
+    },
+    {
+      "nom": "Pointbreak",
       "prix": 0,
       "image": null,
       "type": "Goal Explosion"
     },
     {
-      "nom": "Cristiano",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Shark Attack",
+      "nom": "Close Encounter",
       "prix": 0,
       "image": null,
       "type": "Goal Explosion"
     },
     {
-      "nom": "Shodo",
+      "nom": "Y.O.U.",
       "prix": 0,
       "image": null,
-      "type": "Animated Decal"
+      "type": "Wheels"
     },
     {
-      "nom": "Gravity Bomb",
+      "nom": "Butterflies",
       "prix": 0,
       "image": null,
       "type": "Goal Explosion"
     },
     {
-      "nom": "Yamane",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "StarCar",
+      "nom": "Krew Made",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Dragon Wings: Roasted",
+      "nom": "Villainous",
       "prix": 0,
       "image": null,
-      "type": "Topper"
+      "type": "Rocket Boost"
     },
     {
-      "nom": "Virtuality",
+      "nom": "Jak'd: Obverse",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Satiness",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Infinium",
+      "nom": "Spiralis R2: Flare",
       "prix": 0,
       "image": null,
       "type": "Wheels"
     },
     {
-      "nom": "Hanasha JRL",
+      "nom": "Grimalkin",
       "prix": 0,
       "image": null,
       "type": "Wheels"
     },
     {
-      "nom": "99 Octane",
+      "nom": "Heavy Metal",
       "prix": 0,
       "image": null,
-      "type": "Player Anthem"
+      "type": "Animated Decal"
     },
     {
-      "nom": "Fennec",
+      "nom": "Octane",
+      "prix": 0,
+      "image": null,
+      "type": "Common Body"
+    },
+    {
+      "nom": "X-Devil Mk2",
       "prix": 0,
       "image": null,
       "type": "Import Body"
     },
     {
-      "nom": "Mantis",
+      "nom": "Octane: Chromagic",
       "prix": 0,
       "image": null,
-      "type": "Import Body"
+      "type": "Decal"
     },
     {
-      "nom": "Fennec: Oozy",
+      "nom": "Octane: Ultraheat",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Octane: Polarity",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Fennec: Neo-LL37",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Fennec: Bob's Ramen",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Mantis: Snakeskin",
+      "nom": "X-Devil Mk2: Distortion",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Breakout: Coy Koi",
+      "nom": "Diestro: Agamid",
       "prix": 0,
       "image": null,
-      "type": "Decal"
+      "type": "Animated Decal"
     },
     {
-      "nom": "Octane ZSR: Funny Book",
+      "nom": "Imperator DT5: Windswept",
       "prix": 0,
       "image": null,
       "type": "Decal"
