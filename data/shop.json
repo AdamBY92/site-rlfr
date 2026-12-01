@@ -1,6 +1,6 @@
 {
-  "date_rotation": "2026-11-29T00:00:00.000Z",
-  "prochaine_rotation": "2026-11-30T00:00:00.000Z",
+  "date_rotation": "2026-11-30T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-01T00:00:00.000Z",
   "items": [
     {
       "nom": "Dominus",
@@ -15,121 +15,121 @@
       "type": "Black Market Goal Explosion"
     },
     {
-      "nom": "Phoenix Fire",
+      "nom": "Zomba: Glitched",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Dimensionator",
       "prix": 0,
       "image": null,
       "type": "Goal Explosion"
     },
     {
-      "nom": "Fire God: Multichrome",
+      "nom": "Dominus: Tinted Formal",
       "prix": 0,
       "image": null,
-      "type": "Animated Decal"
+      "type": "Decal"
     },
     {
-      "nom": "Constella",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Astro-CSX",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Prism Schism",
+      "nom": "Hellfire",
       "prix": 0,
       "image": null,
       "type": "Goal Explosion"
     },
     {
-      "nom": "Dominus: Fancy Formal",
+      "nom": "Dominus: Hyperspace",
       "prix": 0,
       "image": null,
-      "type": "Decal"
+      "type": "Animated Decal"
     },
     {
-      "nom": "Cosmosis",
+      "nom": "Sub-Zero",
       "prix": 0,
       "image": null,
       "type": "Goal Explosion"
     },
     {
-      "nom": "Supporter: Prismatic",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Dominus: Flametress",
+      "nom": "Hanami",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Nucleon Clutch",
+      "nom": "Enjin: Roasted",
       "prix": 0,
       "image": null,
       "type": "Wheels"
     },
     {
-      "nom": "Hypnotik",
+      "nom": "Dominus: Shinjuku: Remixed",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "OEM: Holographic",
       "prix": 0,
       "image": null,
       "type": "Wheels"
     },
     {
-      "nom": "ALLDAWAY",
+      "nom": "Sprattle",
       "prix": 0,
       "image": null,
-      "type": "Player Anthem"
+      "type": "Rocket Boost"
     },
     {
-      "nom": "Fennec",
+      "nom": "Starcade",
       "prix": 0,
       "image": null,
-      "type": "Import Body"
+      "type": "Wheels"
     },
     {
-      "nom": "Road Hog XL",
+      "nom": "Octane",
       "prix": 0,
       "image": null,
-      "type": "Import Body"
+      "type": "Common Body"
     },
     {
-      "nom": "Fennec: Huntress Formal",
+      "nom": "Aftershock",
       "prix": 0,
       "image": null,
-      "type": "Decal"
+      "type": "Very Rare Body"
     },
     {
-      "nom": "Fennec: Araki",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Fennec: Bug-Bite",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Road Hog XL: Snakeskin",
+      "nom": "Octane: Distortion",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Venom: Dot Matrix",
+      "nom": "Octane: Saikou Strawberry",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Octane: Hakkaa: Glitched",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Jackal: Sharpshooter",
+      "nom": "Aftershock: Tumbling Blocks",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Diestro: Comic Carrot",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Breakout: Banzai Broccoli",
       "prix": 0,
       "image": null,
       "type": "Decal"
