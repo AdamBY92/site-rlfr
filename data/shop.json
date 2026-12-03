@@ -1,6 +1,6 @@
 {
-  "date_rotation": "2026-12-01T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-02T00:00:00.000Z",
+  "date_rotation": "2026-12-02T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-03T00:00:00.000Z",
   "items": [
     {
       "nom": "Draco: Holographic",
@@ -15,133 +15,133 @@
       "type": "Import Animated Decal"
     },
     {
-      "nom": "Goop",
+      "nom": "Atomizer",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Kinetic Camo",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Ambustion",
+      "nom": "Magma",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Grand Slam",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Mic Drop",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Battle-Stars",
       "prix": 0,
       "image": null,
       "type": "Rocket Boost"
     },
     {
-      "nom": "W.I.P.",
+      "nom": "Torque TX: Inverted",
       "prix": 0,
       "image": null,
-      "type": "Animated Decal"
+      "type": "Wheels"
     },
     {
-      "nom": "Vol. 11",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Exalter",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Neo-Thermal",
+      "nom": "Dark Matter",
       "prix": 0,
       "image": null,
       "type": "Rocket Boost"
     },
     {
-      "nom": "Estrella: Prismatic",
+      "nom": "Doughnut",
       "prix": 0,
       "image": null,
       "type": "Wheels"
     },
     {
-      "nom": "Carbonator",
+      "nom": "Zomba",
       "prix": 0,
       "image": null,
-      "type": "Goal Explosion"
+      "type": "Animated Decal"
     },
     {
-      "nom": "Juiced",
+      "nom": "Fissure",
       "prix": 0,
       "image": null,
-      "type": "Goal Explosion"
+      "type": "Trail"
     },
     {
-      "nom": "Glonex: Holographic",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Pulsus",
+      "nom": "Troika: Inverted",
       "prix": 0,
       "image": null,
       "type": "Wheels"
     },
     {
-      "nom": "SURGE",
-      "prix": 0,
-      "image": null,
-      "type": "Player Anthem"
-    },
-    {
-      "nom": "Dominus",
-      "prix": 0,
-      "image": null,
-      "type": "Exotic Body"
-    },
-    {
-      "nom": "Breakout",
+      "nom": "Octane",
       "prix": 0,
       "image": null,
       "type": "Common Body"
     },
     {
-      "nom": "Dominus: Neo-Star",
+      "nom": "Mantis",
+      "prix": 0,
+      "image": null,
+      "type": "Import Body"
+    },
+    {
+      "nom": "Octane: Lone Wolf",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Dominus: UAP",
+      "nom": "Octane: Block-Rock",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Dominus: Dragon Lord",
+      "nom": "Octane: Shisa",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Mantis: Widow's Web",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Merc: Warlock",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Breakout: Best Coast",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Dominus GT: NNTR",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Masamune: Danpa",
+      "nom": "Endo: MG-88",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
-    },
-    {
-      "nom": "HOLIDAY",
-      "prix": 0,
-      "image": null,
-      "type": "9 items"
     },
     {
       "nom": "BONE SHAKER",
+      "prix": 0,
+      "image": null,
+      "type": "8 items"
+    },
+    {
+      "nom": "TWIN MILL III",
       "prix": 0,
       "image": null,
       "type": "8 items"
