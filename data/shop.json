@@ -1,6 +1,6 @@
 {
-  "date_rotation": "2026-12-03T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-04T00:00:00.000Z",
+  "date_rotation": "2026-12-04T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-05T00:00:00.000Z",
   "items": [
     {
       "nom": "Breakout",
@@ -15,121 +15,121 @@
       "type": "Uncommon Wheels"
     },
     {
-      "nom": "Breakout: Rad Reindeer",
+      "nom": "Breakout: Megafrost",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Krew Loyal",
+      "nom": "Shattered",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Virused",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "YaddaYadda",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Encryption",
+      "nom": "Ectoplasm",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Formal Four-Fours",
+      "nom": "Electroshock",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Ollie: Revolved",
       "prix": 0,
       "image": null,
       "type": "Wheels"
     },
     {
-      "nom": "Hex Tide",
+      "nom": "Biomass",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "In-Finite",
+      "nom": "Puzzle Cube",
       "prix": 0,
       "image": null,
       "type": "Goal Explosion"
     },
     {
-      "nom": "Riser",
+      "nom": "Photon",
       "prix": 0,
       "image": null,
-      "type": "Goal Explosion"
+      "type": "Wheels"
     },
     {
-      "nom": "Skullfire",
-      "prix": 0,
-      "image": null,
-      "type": "Topper"
-    },
-    {
-      "nom": "Beach Party",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "TechnoFlow",
+      "nom": "Flamerate",
       "prix": 0,
       "image": null,
       "type": "Rocket Boost"
     },
     {
-      "nom": "Mandala",
+      "nom": "Voltaic",
       "prix": 0,
       "image": null,
-      "type": "Goal Explosion"
+      "type": "Wheels"
     },
     {
-      "nom": "Therapy",
+      "nom": "Fennec",
       "prix": 0,
       "image": null,
-      "type": "Player Anthem"
+      "type": "Import Body"
     },
     {
-      "nom": "Dominus",
-      "prix": 0,
-      "image": null,
-      "type": "Exotic Body"
-    },
-    {
-      "nom": "Scarab",
+      "nom": "Aftershock",
       "prix": 0,
       "image": null,
       "type": "Very Rare Body"
     },
     {
-      "nom": "Dominus: Suji",
+      "nom": "Fennec: Pineapple Pinchi",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Dominus: Slice-Tag",
+      "nom": "Fennec: Shinjuku: Remixed",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Fennec: Flowrider",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Dominus: Pollo Caliente",
+      "nom": "Aftershock: Huntress",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Scarab: Sea Trow",
+      "nom": "Jäger 619: Neo-Viral",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Masamune: Druk",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Insidio: Sticker Bomb",
+      "nom": "Dominus GT: Callous Bros.",
       "prix": 0,
       "image": null,
       "type": "Decal"
