@@ -3,133 +3,133 @@
   "prochaine_rotation": "2026-12-06T00:00:00.000Z",
   "items": [
     {
-      "nom": "Breakout",
+      "nom": "SnowGlow",
+      "prix": 0,
+      "image": null,
+      "type": "Exotic Animated Decal"
+    },
+    {
+      "nom": "Air Strike",
+      "prix": 0,
+      "image": null,
+      "type": "Black Market Goal Explosion"
+    },
+    {
+      "nom": "Marred Shard",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Brimstone",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Fennec: Hyperspace",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Butterflies: Gilded",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Kalos",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Chameleon",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "King Fang: Radiant",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Lotus Bloom",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Cockroach",
+      "prix": 0,
+      "image": null,
+      "type": "Topper"
+    },
+    {
+      "nom": "Glitch: Glitched",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "So-Low",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Atlas",
+      "prix": 0,
+      "image": null,
+      "type": "Player Anthem"
+    },
+    {
+      "nom": "Octane",
       "prix": 0,
       "image": null,
       "type": "Common Body"
     },
     {
-      "nom": "Veloce",
-      "prix": 0,
-      "image": null,
-      "type": "Uncommon Wheels"
-    },
-    {
-      "nom": "Breakout: Megafrost",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Shattered",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Virused",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "YaddaYadda",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Ectoplasm",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Electroshock",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Ollie: Revolved",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Biomass",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Puzzle Cube",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Photon",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Flamerate",
-      "prix": 0,
-      "image": null,
-      "type": "Rocket Boost"
-    },
-    {
-      "nom": "Voltaic",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Fennec",
+      "nom": "Sentinel",
       "prix": 0,
       "image": null,
       "type": "Import Body"
     },
     {
-      "nom": "Aftershock",
-      "prix": 0,
-      "image": null,
-      "type": "Very Rare Body"
-    },
-    {
-      "nom": "Fennec: Pineapple Pinchi",
+      "nom": "Octane: Tinted Formal",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Fennec: Shinjuku: Remixed",
+      "nom": "Octane: Auto Aura",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Fennec: Flowrider",
+      "nom": "Octane: Migraine",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Sentinel: Vector",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Jäger 619: Mister Monsoon",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Aftershock: Huntress",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Jäger 619: Neo-Viral",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Dominus GT: Callous Bros.",
+      "nom": "Diestro: Rico",
       "prix": 0,
       "image": null,
       "type": "Decal"
