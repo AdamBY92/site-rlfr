@@ -1,150 +1,150 @@
 {
-  "date_rotation": "2026-12-06T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-07T00:00:00.000Z",
+  "date_rotation": "2026-12-07T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-08T00:00:00.000Z",
   "items": [
     {
-      "nom": "SnowGlow",
-      "prix": 0,
-      "image": null,
-      "type": "Exotic Animated Decal"
-    },
-    {
-      "nom": "Air Strike",
+      "nom": "Chronosis",
       "prix": 0,
       "image": null,
       "type": "Black Market Goal Explosion"
     },
     {
-      "nom": "Atlantis",
+      "nom": "Hiro",
       "prix": 0,
       "image": null,
-      "type": "Goal Explosion"
+      "type": "Import Wheels"
     },
     {
-      "nom": "Cristiano: Anodized",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Aquarium",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Halo: Phased",
-      "prix": 0,
-      "image": null,
-      "type": "Topper"
-    },
-    {
-      "nom": "Zero's World",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Heatwave",
+      "nom": "Fire God",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Traction: Hatch",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Stipple Gait",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Strongline",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Royal Crown: Roasted",
-      "prix": 0,
-      "image": null,
-      "type": "Topper"
-    },
-    {
-      "nom": "Astro-CSX: Inverted",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Frostbite",
+      "nom": "Toon Sketch: Gilded",
       "prix": 0,
       "image": null,
       "type": "Rocket Boost"
     },
     {
-      "nom": "Fennec",
-      "prix": 0,
-      "image": null,
-      "type": "Import Body"
-    },
-    {
-      "nom": "Marauder",
-      "prix": 0,
-      "image": null,
-      "type": "Very Rare Body"
-    },
-    {
-      "nom": "Fennec: Nitty-Gritty Huntress",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Fennec: Ombre",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Fennec: Idolix",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Marauder: Martian Wind",
+      "nom": "Tidal Stream",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Masamune: Kawaii",
+      "nom": "Dimensionator",
+      "prix": 0,
+      "image": null,
+      "type": "Rocket Boost"
+    },
+    {
+      "nom": "Kaleidoscope",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Reactor",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Franko Fone: Inverted",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Wild Trip",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Hanasha JRL: Multichrome",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Fire Baller",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Hologlass",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Mark Twain (Glacier Remix)",
+      "prix": 0,
+      "image": null,
+      "type": "Player Anthem"
+    },
+    {
+      "nom": "Dominus",
+      "prix": 0,
+      "image": null,
+      "type": "Exotic Body"
+    },
+    {
+      "nom": "Breakout",
+      "prix": 0,
+      "image": null,
+      "type": "Common Body"
+    },
+    {
+      "nom": "Dominus: Meka",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Breakout: Ripped Comic",
+      "nom": "Dominus: Sovereignteeth",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "BONE SHAKER",
+      "nom": "Dominus: Migraine",
       "prix": 0,
       "image": null,
-      "type": "8 items"
+      "type": "Animated Decal"
     },
     {
-      "nom": "TWIN MILL III",
+      "nom": "Breakout: First Impression",
       "prix": 0,
       "image": null,
-      "type": "8 items"
+      "type": "Decal"
+    },
+    {
+      "nom": "Jäger 619: Camazotz",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Komodo: Takeover",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "RLCS RALEIGH",
+      "prix": 0,
+      "image": null,
+      "type": "3 items"
+    },
+    {
+      "nom": "RLCS BIRMINGHAM",
+      "prix": 0,
+      "image": null,
+      "type": "3 items"
     }
   ]
 }
