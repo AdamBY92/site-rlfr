@@ -1,150 +1,150 @@
 {
-  "date_rotation": "2026-12-11T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-12T00:00:00.000Z",
+  "date_rotation": "2026-12-12T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-13T00:00:00.000Z",
   "items": [
     {
-      "nom": "Chronosis",
+      "nom": "DIGNITAS",
       "prix": 0,
       "image": null,
-      "type": "Black Market Goal Explosion"
+      "type": "3 items · 300–500 Credits each"
     },
     {
-      "nom": "Hiro",
+      "nom": "FURIA",
       "prix": 0,
       "image": null,
-      "type": "Import Wheels"
+      "type": "3 items · 300–500 Credits each"
     },
     {
-      "nom": "Fire God",
+      "nom": "FUT ESPORTS",
       "prix": 0,
       "image": null,
-      "type": "Animated Decal"
+      "type": "3 items · 300–500 Credits each"
     },
     {
-      "nom": "Toon Sketch: Gilded",
+      "nom": "GEEKAY ESPORTS",
       "prix": 0,
       "image": null,
-      "type": "Rocket Boost"
+      "type": "3 items · 300–500 Credits each"
     },
     {
-      "nom": "Tidal Stream",
+      "nom": "GEN.G MOBIL 1",
       "prix": 0,
       "image": null,
-      "type": "Animated Decal"
+      "type": "3 items · 300–500 Credits each"
     },
     {
-      "nom": "Dimensionator",
+      "nom": "GENTLE MATES",
       "prix": 0,
       "image": null,
-      "type": "Rocket Boost"
+      "type": "3 items · 300–500 Credits each"
     },
     {
-      "nom": "Kaleidoscope",
+      "nom": "KARMINE CORP",
       "prix": 0,
       "image": null,
-      "type": "Animated Decal"
+      "type": "3 items · 300–500 Credits each"
     },
     {
-      "nom": "Reactor",
+      "nom": "KC PIONEERS",
       "prix": 0,
       "image": null,
-      "type": "Wheels"
+      "type": "3 items · 300–500 Credits each"
     },
     {
-      "nom": "Franko Fone: Inverted",
+      "nom": "NINJAS IN PYJAMAS",
       "prix": 0,
       "image": null,
-      "type": "Wheels"
+      "type": "3 items · 300–500 Credits each"
     },
     {
-      "nom": "Wild Trip",
+      "nom": "NRG",
       "prix": 0,
       "image": null,
-      "type": "Animated Decal"
+      "type": "3 items · 300–500 Credits each"
     },
     {
-      "nom": "Hanasha JRL: Multichrome",
+      "nom": "PWR",
       "prix": 0,
       "image": null,
-      "type": "Wheels"
+      "type": "3 items · 300–500 Credits each"
     },
     {
-      "nom": "Fire Baller",
+      "nom": "SHOPIFY REBELLION",
       "prix": 0,
       "image": null,
-      "type": "Goal Explosion"
+      "type": "3 items · 300–500 Credits each"
     },
     {
-      "nom": "Hologlass",
+      "nom": "SPACESTATION GAMING",
       "prix": 0,
       "image": null,
-      "type": "Goal Explosion"
+      "type": "3 items · 300–500 Credits each"
     },
     {
-      "nom": "Mark Twain (Glacier Remix)",
+      "nom": "TEAM FALCONS",
       "prix": 0,
       "image": null,
-      "type": "Player Anthem"
+      "type": "3 items · 300–500 Credits each"
     },
     {
-      "nom": "Dominus",
+      "nom": "TEAM VITALITY",
       "prix": 0,
       "image": null,
-      "type": "Exotic Body"
+      "type": "3 items · 300–500 Credits each"
     },
     {
-      "nom": "Breakout",
+      "nom": "TSM",
+      "prix": 0,
+      "image": null,
+      "type": "3 items · 300–500 Credits each"
+    },
+    {
+      "nom": "TWISTED MINDS",
+      "prix": 0,
+      "image": null,
+      "type": "3 items · 300–500 Credits each"
+    },
+    {
+      "nom": "WILDCARD",
+      "prix": 0,
+      "image": null,
+      "type": "3 items · 300–500 Credits each"
+    },
+    {
+      "nom": "MIBR",
+      "prix": 0,
+      "image": null,
+      "type": "2 items · 300–500 Credits each"
+    },
+    {
+      "nom": "MANCHESTER CITY",
+      "prix": 0,
+      "image": null,
+      "type": "3 items · 300–500 Credits each"
+    },
+    {
+      "nom": "M80",
+      "prix": 0,
+      "image": null,
+      "type": "2 items · 300–500 Credits each"
+    },
+    {
+      "nom": "Octane",
       "prix": 0,
       "image": null,
       "type": "Common Body"
     },
     {
-      "nom": "Dominus: Meka",
+      "nom": "Phrosgoth",
+      "prix": 0,
+      "image": null,
+      "type": "Black Market Goal Explosion"
+    },
+    {
+      "nom": "Octane: Chromagic",
       "prix": 0,
       "image": null,
       "type": "Decal"
-    },
-    {
-      "nom": "Dominus: Sovereignteeth",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Dominus: Migraine",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Breakout: First Impression",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Jäger 619: Camazotz",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Komodo: Takeover",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "RLCS RALEIGH",
-      "prix": 0,
-      "image": null,
-      "type": "3 items"
-    },
-    {
-      "nom": "RLCS BIRMINGHAM",
-      "prix": 0,
-      "image": null,
-      "type": "3 items"
     }
   ]
 }
