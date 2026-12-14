@@ -1,6 +1,6 @@
 {
-  "date_rotation": "2026-12-12T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-13T00:00:00.000Z",
+  "date_rotation": "2026-12-13T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-14T00:00:00.000Z",
   "items": [
     {
       "nom": "DIGNITAS",
@@ -129,22 +129,22 @@
       "type": "2 items · 300–500 Credits each"
     },
     {
-      "nom": "Octane",
-      "prix": 0,
-      "image": null,
-      "type": "Common Body"
-    },
-    {
-      "nom": "Phrosgoth",
+      "nom": "Close Encounter",
       "prix": 0,
       "image": null,
       "type": "Black Market Goal Explosion"
     },
     {
-      "nom": "Octane: Agamid",
+      "nom": "Kilowut",
       "prix": 0,
       "image": null,
-      "type": "Animated Decal"
+      "type": "Black Market Animated Decal"
+    },
+    {
+      "nom": "Cosmosis",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
     }
   ]
 }
