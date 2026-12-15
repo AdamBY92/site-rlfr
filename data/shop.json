@@ -1,132 +1,108 @@
 {
-  "date_rotation": "2026-12-13T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-14T00:00:00.000Z",
+  "date_rotation": "2026-12-14T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-15T00:00:00.000Z",
   "items": [
     {
-      "nom": "DIGNITAS",
+      "nom": "NRG",
       "prix": 0,
       "image": null,
-      "type": "3 items · 300–500 Credits each"
-    },
-    {
-      "nom": "FURIA",
-      "prix": 0,
-      "image": null,
-      "type": "3 items · 300–500 Credits each"
-    },
-    {
-      "nom": "FUT ESPORTS",
-      "prix": 0,
-      "image": null,
-      "type": "3 items · 300–500 Credits each"
-    },
-    {
-      "nom": "GEEKAY ESPORTS",
-      "prix": 0,
-      "image": null,
-      "type": "3 items · 300–500 Credits each"
+      "type": "2 items · 200–700 Credits each"
     },
     {
       "nom": "GEN.G MOBIL 1",
       "prix": 0,
       "image": null,
-      "type": "3 items · 300–500 Credits each"
-    },
-    {
-      "nom": "GENTLE MATES",
-      "prix": 0,
-      "image": null,
-      "type": "3 items · 300–500 Credits each"
-    },
-    {
-      "nom": "KARMINE CORP",
-      "prix": 0,
-      "image": null,
-      "type": "3 items · 300–500 Credits each"
-    },
-    {
-      "nom": "KC PIONEERS",
-      "prix": 0,
-      "image": null,
-      "type": "3 items · 300–500 Credits each"
-    },
-    {
-      "nom": "NINJAS IN PYJAMAS",
-      "prix": 0,
-      "image": null,
-      "type": "3 items · 300–500 Credits each"
-    },
-    {
-      "nom": "NRG",
-      "prix": 0,
-      "image": null,
-      "type": "3 items · 300–500 Credits each"
-    },
-    {
-      "nom": "PWR",
-      "prix": 0,
-      "image": null,
-      "type": "3 items · 300–500 Credits each"
-    },
-    {
-      "nom": "SHOPIFY REBELLION",
-      "prix": 0,
-      "image": null,
-      "type": "3 items · 300–500 Credits each"
+      "type": "2 items · 200–700 Credits each"
     },
     {
       "nom": "SPACESTATION GAMING",
       "prix": 0,
       "image": null,
-      "type": "3 items · 300–500 Credits each"
+      "type": "2 items · 200–700 Credits each"
     },
     {
-      "nom": "TEAM FALCONS",
+      "nom": "SHOPIFY REBELLION",
       "prix": 0,
       "image": null,
-      "type": "3 items · 300–500 Credits each"
+      "type": "2 items · 200–700 Credits each"
+    },
+    {
+      "nom": "FUT ESPORTS",
+      "prix": 0,
+      "image": null,
+      "type": "2 items · 200–700 Credits each"
+    },
+    {
+      "nom": "GENTLE MATES",
+      "prix": 0,
+      "image": null,
+      "type": "2 items · 200–700 Credits each"
+    },
+    {
+      "nom": "KARMINE CORP",
+      "prix": 0,
+      "image": null,
+      "type": "2 items · 200–700 Credits each"
+    },
+    {
+      "nom": "NINJAS IN PYJAMAS",
+      "prix": 0,
+      "image": null,
+      "type": "2 items · 200–700 Credits each"
     },
     {
       "nom": "TEAM VITALITY",
       "prix": 0,
       "image": null,
-      "type": "3 items · 300–500 Credits each"
-    },
-    {
-      "nom": "TSM",
-      "prix": 0,
-      "image": null,
-      "type": "3 items · 300–500 Credits each"
-    },
-    {
-      "nom": "TWISTED MINDS",
-      "prix": 0,
-      "image": null,
-      "type": "3 items · 300–500 Credits each"
-    },
-    {
-      "nom": "WILDCARD",
-      "prix": 0,
-      "image": null,
-      "type": "3 items · 300–500 Credits each"
-    },
-    {
-      "nom": "MIBR",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 300–500 Credits each"
+      "type": "2 items · 200–700 Credits each"
     },
     {
       "nom": "MANCHESTER CITY",
       "prix": 0,
       "image": null,
-      "type": "3 items · 300–500 Credits each"
+      "type": "2 items · 200–700 Credits each"
     },
     {
-      "nom": "M80",
+      "nom": "FURIA",
       "prix": 0,
       "image": null,
-      "type": "2 items · 300–500 Credits each"
+      "type": "2 items · 200–700 Credits each"
+    },
+    {
+      "nom": "FAZE CLAN",
+      "prix": 0,
+      "image": null,
+      "type": "2 items · 200–700 Credits each"
+    },
+    {
+      "nom": "TEAM FALCONS",
+      "prix": 0,
+      "image": null,
+      "type": "2 items · 200–700 Credits each"
+    },
+    {
+      "nom": "TWISTED MINDS",
+      "prix": 0,
+      "image": null,
+      "type": "2 items · 200–700 Credits each"
+    },
+    {
+      "nom": "WOLVES ESPORTS",
+      "prix": 0,
+      "image": null,
+      "type": "2 items · 200–700 Credits each"
+    },
+    {
+      "nom": "WILDCARD",
+      "prix": 0,
+      "image": null,
+      "type": "2 items · 200–700 Credits each"
+    },
+    {
+      "nom": "KC PIONEERS",
+      "prix": 0,
+      "image": null,
+      "type": "2 items · 200–700 Credits each"
     },
     {
       "nom": "Close Encounter",
@@ -141,10 +117,34 @@
       "type": "Black Market Animated Decal"
     },
     {
-      "nom": "Cosmosis",
+      "nom": "Dimensionator",
       "prix": 0,
       "image": null,
       "type": "Goal Explosion"
+    },
+    {
+      "nom": "Satiness",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Hexed",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Nucleon Clutch",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Toon Sketch",
+      "prix": 0,
+      "image": null,
+      "type": "Rocket Boost"
     }
   ]
 }
