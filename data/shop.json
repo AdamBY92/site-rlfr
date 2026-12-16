@@ -1,6 +1,6 @@
 {
-  "date_rotation": "2026-12-14T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-15T00:00:00.000Z",
+  "date_rotation": "2026-12-15T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-16T00:00:00.000Z",
   "items": [
     {
       "nom": "NRG",
@@ -105,46 +105,46 @@
       "type": "2 items · 200–700 Credits each"
     },
     {
-      "nom": "Close Encounter",
+      "nom": "Gentle Mates (Club Champ)",
       "prix": 0,
       "image": null,
-      "type": "Black Market Goal Explosion"
+      "type": "Exotic Decal"
     },
     {
-      "nom": "Kilowut",
+      "nom": "Dominus",
       "prix": 0,
       "image": null,
-      "type": "Black Market Animated Decal"
+      "type": "Exotic Body"
     },
     {
-      "nom": "Dimensionator",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Satiness",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Hexed",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Nucleon Clutch",
+      "nom": "OEM",
       "prix": 0,
       "image": null,
       "type": "Wheels"
     },
     {
-      "nom": "Toon Sketch",
+      "nom": "Gentle Mates (Club Champ)",
       "prix": 0,
       "image": null,
-      "type": "Rocket Boost"
+      "type": "Player Banner"
+    },
+    {
+      "nom": "Exalter",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Poly Pop",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Goop",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
     }
   ]
 }
