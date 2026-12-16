@@ -1,6 +1,6 @@
 {
-  "date_rotation": "2026-12-15T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-16T00:00:00.000Z",
+  "date_rotation": "2026-12-16T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-17T00:00:00.000Z",
   "items": [
     {
       "nom": "NRG",
@@ -111,40 +111,40 @@
       "type": "Exotic Decal"
     },
     {
-      "nom": "Dominus",
+      "nom": "Fennec",
       "prix": 0,
       "image": null,
-      "type": "Exotic Body"
+      "type": "Import Body"
     },
     {
-      "nom": "OEM",
+      "nom": "Nagamaki",
       "prix": 0,
       "image": null,
       "type": "Wheels"
     },
     {
-      "nom": "Gentle Mates (Club Champ)",
-      "prix": 0,
-      "image": null,
-      "type": "Player Banner"
-    },
-    {
-      "nom": "Exalter",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Poly Pop",
+      "nom": "Yeehaw",
       "prix": 0,
       "image": null,
       "type": "Goal Explosion"
     },
     {
-      "nom": "Goop",
+      "nom": "Burnout",
+      "prix": 0,
+      "image": null,
+      "type": "Rocket Boost"
+    },
+    {
+      "nom": "Magma",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
+    },
+    {
+      "nom": "Fissure",
+      "prix": 0,
+      "image": null,
+      "type": "Trail"
     }
   ]
 }
