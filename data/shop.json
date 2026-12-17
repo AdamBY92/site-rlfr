@@ -1,6 +1,6 @@
 {
-  "date_rotation": "2026-12-16T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-17T00:00:00.000Z",
+  "date_rotation": "2026-12-17T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-18T00:00:00.000Z",
   "items": [
     {
       "nom": "NRG",
@@ -105,46 +105,46 @@
       "type": "2 items · 200–700 Credits each"
     },
     {
-      "nom": "Gentle Mates (Club Champ)",
+      "nom": "Dieci",
       "prix": 0,
       "image": null,
-      "type": "Exotic Decal"
+      "type": "Uncommon Wheels"
     },
     {
-      "nom": "Fennec",
+      "nom": "Krew Loyal",
       "prix": 0,
       "image": null,
-      "type": "Import Body"
+      "type": "Import Animated Decal"
     },
     {
-      "nom": "Nagamaki",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Yeehaw",
+      "nom": "Singularity",
       "prix": 0,
       "image": null,
       "type": "Goal Explosion"
     },
     {
-      "nom": "Burnout",
-      "prix": 0,
-      "image": null,
-      "type": "Rocket Boost"
-    },
-    {
-      "nom": "Magma",
+      "nom": "Kinetic Camo",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Fissure",
+      "nom": "TechnoFlow",
       "prix": 0,
       "image": null,
-      "type": "Trail"
+      "type": "Rocket Boost"
+    },
+    {
+      "nom": "Carbonator",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Pixelated Shades",
+      "prix": 0,
+      "image": null,
+      "type": "Topper"
     }
   ]
 }
