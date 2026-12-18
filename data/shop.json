@@ -1,6 +1,6 @@
 {
-  "date_rotation": "2026-12-17T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-18T00:00:00.000Z",
+  "date_rotation": "2026-12-18T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-19T00:00:00.000Z",
   "items": [
     {
       "nom": "NRG",
@@ -111,40 +111,40 @@
       "type": "Uncommon Wheels"
     },
     {
-      "nom": "Krew Loyal",
+      "nom": "Ectoplasm",
       "prix": 0,
       "image": null,
       "type": "Import Animated Decal"
     },
     {
-      "nom": "Singularity",
+      "nom": "Dragon Wings: Roasted",
       "prix": 0,
       "image": null,
-      "type": "Goal Explosion"
+      "type": "Topper"
     },
     {
-      "nom": "Kinetic Camo",
+      "nom": "Biomass",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "TechnoFlow",
-      "prix": 0,
-      "image": null,
-      "type": "Rocket Boost"
-    },
-    {
-      "nom": "Carbonator",
+      "nom": "Grand Slam",
       "prix": 0,
       "image": null,
       "type": "Goal Explosion"
     },
     {
-      "nom": "Pixelated Shades",
+      "nom": "Party Time",
       "prix": 0,
       "image": null,
-      "type": "Topper"
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Pyrrhos",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
     }
   ]
 }
