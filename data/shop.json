@@ -1,7 +1,133 @@
 {
-  "date_rotation": "2026-12-20T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-21T00:00:00.000Z",
+  "date_rotation": "2026-12-21T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-22T00:00:00.000Z",
   "items": [
+    {
+      "nom": "Dominus",
+      "prix": 0,
+      "image": null,
+      "type": "Exotic Body"
+    },
+    {
+      "nom": "Shark Attack",
+      "prix": 0,
+      "image": null,
+      "type": "Exotic Goal Explosion"
+    },
+    {
+      "nom": "Dominus: Megafrost",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Buffy-Sugo",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Dominus: Migraine",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Dominus: Fancy Formal",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Frostbite",
+      "prix": 0,
+      "image": null,
+      "type": "Rocket Boost"
+    },
+    {
+      "nom": "J-Peggy",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Toon Sketch: Gilded",
+      "prix": 0,
+      "image": null,
+      "type": "Rocket Boost"
+    },
+    {
+      "nom": "Electroshock",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Glonex: Holographic",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Infinium",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Absence",
+      "prix": 0,
+      "image": null,
+      "type": "Player Anthem"
+    },
+    {
+      "nom": "Octane",
+      "prix": 0,
+      "image": null,
+      "type": "Common Body"
+    },
+    {
+      "nom": "Marauder",
+      "prix": 0,
+      "image": null,
+      "type": "Very Rare Body"
+    },
+    {
+      "nom": "Octane: Ombre",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Octane: Kingtress",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Octane: Hakkaa: Glitched",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Marauder: Martian Wind",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Breakout: First Impression",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Diestro: Rico",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
     {
       "nom": "NRG",
       "prix": 0,
@@ -19,132 +145,6 @@
       "prix": 0,
       "image": null,
       "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "SHOPIFY REBELLION",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "FUT ESPORTS",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "GENTLE MATES",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "KARMINE CORP",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "NINJAS IN PYJAMAS",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "TEAM VITALITY",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "MANCHESTER CITY",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "FURIA",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "FAZE CLAN",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "TEAM FALCONS",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "TWISTED MINDS",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "WOLVES ESPORTS",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "WILDCARD",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "KC PIONEERS",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "Standard",
-      "prix": 0,
-      "image": null,
-      "type": "Common Rocket Boost"
-    },
-    {
-      "nom": "Heatwave",
-      "prix": 0,
-      "image": null,
-      "type": "Black Market Animated Decal"
-    },
-    {
-      "nom": "Hamster: Holographic",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Virtuality",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Beach Party",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Chameleon",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Spiralis R2: Flare",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
     }
   ]
 }
