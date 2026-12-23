@@ -1,7 +1,85 @@
 {
-  "date_rotation": "2026-12-22T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-23T00:00:00.000Z",
+  "date_rotation": "2026-12-23T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-24T00:00:00.000Z",
   "items": [
+    {
+      "nom": "Dueling Dragons: Anodized",
+      "prix": 0,
+      "image": null,
+      "type": "Black Market Goal Explosion"
+    },
+    {
+      "nom": "Fire God: Multichrome",
+      "prix": 0,
+      "image": null,
+      "type": "Black Market Animated Decal"
+    },
+    {
+      "nom": "Decemberist",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Flutterby: Multichrome",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "So-Low",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Zomba: Glitched",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Ink",
+      "prix": 0,
+      "image": null,
+      "type": "Rocket Boost"
+    },
+    {
+      "nom": "Producer",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Sub-Zero",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Astro-CSX: Inverted",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Vol. 11",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Discotheque",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "RAVE",
+      "prix": 0,
+      "image": null,
+      "type": "Player Anthem"
+    },
     {
       "nom": "Dominus",
       "prix": 0,
@@ -9,124 +87,46 @@
       "type": "Exotic Body"
     },
     {
-      "nom": "Shark Attack",
-      "prix": 0,
-      "image": null,
-      "type": "Exotic Goal Explosion"
-    },
-    {
-      "nom": "Stipple Gait",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Dominus: Meka",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Puzzle Cube",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Dominus: Suji",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Cockroach",
-      "prix": 0,
-      "image": null,
-      "type": "Topper"
-    },
-    {
-      "nom": "QuarterRoll: Radiant",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Shade Raid",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Flamerate",
-      "prix": 0,
-      "image": null,
-      "type": "Rocket Boost"
-    },
-    {
-      "nom": "Skullfire",
-      "prix": 0,
-      "image": null,
-      "type": "Topper"
-    },
-    {
-      "nom": "SARPBC",
-      "prix": 0,
-      "image": null,
-      "type": "Rocket Boost"
-    },
-    {
-      "nom": "Dominus: Holiday Deco",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Fennec",
+      "nom": "Breakout Type-S",
       "prix": 0,
       "image": null,
       "type": "Import Body"
     },
     {
-      "nom": "X-Devil Mk2",
-      "prix": 0,
-      "image": null,
-      "type": "Import Body"
-    },
-    {
-      "nom": "Fennec: Flowrider",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Fennec: Idolix",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Fennec: Bob's Ramen",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "X-Devil Mk2: Agamid",
+      "nom": "Dominus: Shinjuku: Remixed",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Masamune: Oni",
+      "nom": "Dominus: Neo-Star",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Twinzer: Dune Racer",
+      "nom": "Dominus: Lo Freq",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Breakout Type-S: Funny Book",
       "prix": 0,
       "image": null,
       "type": "Decal"
+    },
+    {
+      "nom": "Jäger 619: Camazotz",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Breakout: Dot Matrix",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
     },
     {
       "nom": "NRG",
