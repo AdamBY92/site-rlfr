@@ -1,6 +1,6 @@
 {
-  "date_rotation": "2026-12-23T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-24T00:00:00.000Z",
+  "date_rotation": "2026-12-24T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-25T00:00:00.000Z",
   "items": [
     {
       "nom": "Dueling Dragons: Anodized",
@@ -15,118 +15,118 @@
       "type": "Black Market Animated Decal"
     },
     {
-      "nom": "Decemberist",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Flutterby: Multichrome",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "So-Low",
+      "nom": "Draco: Frosted",
       "prix": 0,
       "image": null,
       "type": "Wheels"
     },
     {
-      "nom": "Zomba: Glitched",
+      "nom": "Strongline",
       "prix": 0,
       "image": null,
-      "type": "Wheels"
+      "type": "Decal"
     },
     {
-      "nom": "Ink",
+      "nom": "Toon Sketch",
+      "prix": 0,
+      "image": null,
+      "type": "Trail"
+    },
+    {
+      "nom": "Tidal Stream",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Nitrous",
       "prix": 0,
       "image": null,
       "type": "Rocket Boost"
     },
     {
-      "nom": "Producer",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Sub-Zero",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Astro-CSX: Inverted",
+      "nom": "Cytoplasm: Inverted",
       "prix": 0,
       "image": null,
       "type": "Wheels"
     },
     {
-      "nom": "Vol. 11",
+      "nom": "Autoradic",
       "prix": 0,
       "image": null,
-      "type": "Goal Explosion"
+      "type": "Decal"
     },
     {
-      "nom": "Discotheque",
+      "nom": "CNTCT-1: Infinite",
       "prix": 0,
       "image": null,
       "type": "Wheels"
     },
     {
-      "nom": "RAVE",
+      "nom": "Surge Burst",
       "prix": 0,
       "image": null,
-      "type": "Player Anthem"
+      "type": "Goal Explosion"
     },
     {
-      "nom": "Dominus",
+      "nom": "Photon",
       "prix": 0,
       "image": null,
-      "type": "Exotic Body"
+      "type": "Wheels"
     },
     {
-      "nom": "Breakout Type-S",
+      "nom": "Fire Baller",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Octane",
+      "prix": 0,
+      "image": null,
+      "type": "Common Body"
+    },
+    {
+      "nom": "Sentinel",
       "prix": 0,
       "image": null,
       "type": "Import Body"
     },
     {
-      "nom": "Dominus: Shinjuku: Remixed",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Dominus: Neo-Star",
+      "nom": "Octane: Tinted Formal",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Dominus: Lo Freq",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Breakout Type-S: Funny Book",
+      "nom": "Octane: MG-88 Huntress",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Jäger 619: Camazotz",
+      "nom": "Octane: Abtruse",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Breakout: Dot Matrix",
+      "nom": "Sentinel: Vector",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
+    },
+    {
+      "nom": "Komodo: Takeover",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Octane ZSR: Tribal",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
     },
     {
       "nom": "NRG",
