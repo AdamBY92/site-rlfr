@@ -1,129 +1,123 @@
 {
-  "date_rotation": "2026-12-24T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-25T00:00:00.000Z",
+  "date_rotation": "2026-12-25T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-26T00:00:00.000Z",
   "items": [
     {
-      "nom": "Dueling Dragons: Anodized",
-      "prix": 0,
-      "image": null,
-      "type": "Black Market Goal Explosion"
-    },
-    {
-      "nom": "Fire God: Multichrome",
-      "prix": 0,
-      "image": null,
-      "type": "Black Market Animated Decal"
-    },
-    {
-      "nom": "Draco: Frosted",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Strongline",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Toon Sketch",
-      "prix": 0,
-      "image": null,
-      "type": "Trail"
-    },
-    {
-      "nom": "Tidal Stream",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Nitrous",
-      "prix": 0,
-      "image": null,
-      "type": "Rocket Boost"
-    },
-    {
-      "nom": "Cytoplasm: Inverted",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Autoradic",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "CNTCT-1: Infinite",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Surge Burst",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Photon",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Fire Baller",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Octane",
-      "prix": 0,
-      "image": null,
-      "type": "Common Body"
-    },
-    {
-      "nom": "Sentinel",
+      "nom": "Fennec",
       "prix": 0,
       "image": null,
       "type": "Import Body"
     },
     {
-      "nom": "Octane: Tinted Formal",
+      "nom": "Shodo",
+      "prix": 0,
+      "image": null,
+      "type": "Black Market Animated Decal"
+    },
+    {
+      "nom": "Prism Schism",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Fennec: Fancy Formal",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Octane: MG-88 Huntress",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Octane: Abtruse",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Sentinel: Vector",
+      "nom": "Fennec: Shinjuku",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Komodo: Takeover",
+      "nom": "Dragon Wings: Frosted",
+      "prix": 0,
+      "image": null,
+      "type": "Topper"
+    },
+    {
+      "nom": "Brewha: Inverted",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Fennec: Pineapple Pinchi",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Octane ZSR: Tribal",
+      "nom": "Excavator",
+      "prix": 0,
+      "image": null,
+      "type": "Trail"
+    },
+    {
+      "nom": "Hypnotik",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Aquarium",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Ghost",
+      "prix": 0,
+      "image": null,
+      "type": "Player Anthem"
+    },
+    {
+      "nom": "Dominus",
+      "prix": 0,
+      "image": null,
+      "type": "Exotic Body"
+    },
+    {
+      "nom": "Aftershock",
+      "prix": 0,
+      "image": null,
+      "type": "Very Rare Body"
+    },
+    {
+      "nom": "Dominus: Tomato Titan",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Dominus: Flametress",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Dominus: Suji",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Aftershock: Kana",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Cyclone: Araki",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Breakout: Coy Koi",
       "prix": 0,
       "image": null,
       "type": "Decal"
@@ -142,6 +136,12 @@
     },
     {
       "nom": "SPACESTATION GAMING",
+      "prix": 0,
+      "image": null,
+      "type": "2 items · 200–700 Credits each"
+    },
+    {
+      "nom": "SHOPIFY REBELLION",
       "prix": 0,
       "image": null,
       "type": "2 items · 200–700 Credits each"
