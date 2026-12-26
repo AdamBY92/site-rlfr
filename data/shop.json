@@ -1,6 +1,6 @@
 {
-  "date_rotation": "2026-12-25T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-26T00:00:00.000Z",
+  "date_rotation": "2026-12-26T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-27T00:00:00.000Z",
   "items": [
     {
       "nom": "Fennec",
@@ -9,115 +9,115 @@
       "type": "Import Body"
     },
     {
-      "nom": "Shodo",
+      "nom": "Fennec: Ombre",
       "prix": 0,
       "image": null,
-      "type": "Black Market Animated Decal"
+      "type": "Very Rare Decal"
     },
     {
-      "nom": "Prism Schism",
+      "nom": "Atlantis",
       "prix": 0,
       "image": null,
       "type": "Goal Explosion"
     },
     {
-      "nom": "Fennec: Fancy Formal",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Fennec: Shinjuku",
+      "nom": "Fennec: Hyperspace",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Dragon Wings: Frosted",
+      "nom": "Chronosis",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Creeper",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Retrogression",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Cutter: Inverted",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Esoto 4R: Inverted",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Fennec: Huntress Formal",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Kalos",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Royal Crown: Frosted",
       "prix": 0,
       "image": null,
       "type": "Topper"
     },
     {
-      "nom": "Brewha: Inverted",
+      "nom": "Octane",
       "prix": 0,
       "image": null,
-      "type": "Wheels"
+      "type": "Common Body"
     },
     {
-      "nom": "Fennec: Pineapple Pinchi",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Excavator",
-      "prix": 0,
-      "image": null,
-      "type": "Trail"
-    },
-    {
-      "nom": "Hypnotik",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Aquarium",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Ghost",
-      "prix": 0,
-      "image": null,
-      "type": "Player Anthem"
-    },
-    {
-      "nom": "Dominus",
-      "prix": 0,
-      "image": null,
-      "type": "Exotic Body"
-    },
-    {
-      "nom": "Aftershock",
+      "nom": "Triton",
       "prix": 0,
       "image": null,
       "type": "Very Rare Body"
     },
     {
-      "nom": "Dominus: Tomato Titan",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Dominus: Flametress",
+      "nom": "Octane: Lo Freq",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Dominus: Suji",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Aftershock: Kana",
+      "nom": "Octane: Auto Aura",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Cyclone: Araki",
+      "nom": "Octane: Krew Supreme",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Breakout: Coy Koi",
+      "nom": "Triton: Tumbling Blocks",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Diestro: Agamid",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Octane ZSR: Jiangshi",
       "prix": 0,
       "image": null,
       "type": "Decal"
