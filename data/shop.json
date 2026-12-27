@@ -1,7 +1,73 @@
 {
-  "date_rotation": "2026-12-26T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-27T00:00:00.000Z",
+  "date_rotation": "2026-12-27T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-28T00:00:00.000Z",
   "items": [
+    {
+      "nom": "Marred Shard",
+      "prix": 0,
+      "image": null,
+      "type": "Limited Animated Decal"
+    },
+    {
+      "nom": "Brimstone",
+      "prix": 0,
+      "image": null,
+      "type": "Limited Goal Explosion"
+    },
+    {
+      "nom": "Krew Made",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Butterflies",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Storm Watch: Noire",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Pixel Melon",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "StarCar",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Corbital",
+      "prix": 0,
+      "image": null,
+      "type": "Topper"
+    },
+    {
+      "nom": "Jak'd: Obverse",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Cristiano: Frosted",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Gravity Bomb",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
     {
       "nom": "Fennec",
       "prix": 0,
@@ -9,118 +75,46 @@
       "type": "Import Body"
     },
     {
-      "nom": "Fennec: Ombre",
+      "nom": "Animus GP",
       "prix": 0,
       "image": null,
-      "type": "Very Rare Decal"
+      "type": "Import Body"
     },
     {
-      "nom": "Atlantis",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Fennec: Hyperspace",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Chronosis",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Creeper",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Retrogression",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Cutter: Inverted",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Esoto 4R: Inverted",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Fennec: Huntress Formal",
+      "nom": "Fennec: Huntress",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Kalos",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Royal Crown: Frosted",
-      "prix": 0,
-      "image": null,
-      "type": "Topper"
-    },
-    {
-      "nom": "Octane",
-      "prix": 0,
-      "image": null,
-      "type": "Common Body"
-    },
-    {
-      "nom": "Triton",
-      "prix": 0,
-      "image": null,
-      "type": "Very Rare Body"
-    },
-    {
-      "nom": "Octane: Lo Freq",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Octane: Auto Aura",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Octane: Krew Supreme",
+      "nom": "Fennec: Neo-LL37",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Triton: Tumbling Blocks",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Diestro: Agamid",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Octane ZSR: Jiangshi",
+      "nom": "Fennec: Bad Buffy",
       "prix": 0,
       "image": null,
       "type": "Decal"
+    },
+    {
+      "nom": "Animus GP: Snakeskin",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Twinzer: Kana",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Venom: Dot Matrix",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
     },
     {
       "nom": "NRG",
@@ -142,6 +136,12 @@
     },
     {
       "nom": "SHOPIFY REBELLION",
+      "prix": 0,
+      "image": null,
+      "type": "2 items · 200–700 Credits each"
+    },
+    {
+      "nom": "FUT ESPORTS",
       "prix": 0,
       "image": null,
       "type": "2 items · 200–700 Credits each"
