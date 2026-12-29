@@ -1,73 +1,7 @@
 {
-  "date_rotation": "2026-12-28T00:00:00.000Z",
-  "prochaine_rotation": "2026-12-29T00:00:00.000Z",
+  "date_rotation": "2026-12-29T00:00:00.000Z",
+  "prochaine_rotation": "2026-12-30T00:00:00.000Z",
   "items": [
-    {
-      "nom": "Kilowut",
-      "prix": 0,
-      "image": null,
-      "type": "Black Market Animated Decal"
-    },
-    {
-      "nom": "YaddaYadda",
-      "prix": 0,
-      "image": null,
-      "type": "Limited Animated Decal"
-    },
-    {
-      "nom": "Cosmic Overdrive",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Satiness",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Cold Front",
-      "prix": 0,
-      "image": null,
-      "type": "Goal Explosion"
-    },
-    {
-      "nom": "Veski: Inverted",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Manta Ray",
-      "prix": 0,
-      "image": null,
-      "type": "Topper"
-    },
-    {
-      "nom": "Firewall",
-      "prix": 0,
-      "image": null,
-      "type": "Trail"
-    },
-    {
-      "nom": "Glitch: Glitched",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Show-Cal",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "HNY: Inverted",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
     {
       "nom": "Octane",
       "prix": 0,
@@ -75,46 +9,118 @@
       "type": "Common Body"
     },
     {
-      "nom": "Road Hog XL",
+      "nom": "Octane: Chromagic",
+      "prix": 0,
+      "image": null,
+      "type": "Exotic Decal"
+    },
+    {
+      "nom": "Octane: Polarity",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Shattered",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Octane: Christmas Tree",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Tarnation",
+      "prix": 0,
+      "image": null,
+      "type": "Trail"
+    },
+    {
+      "nom": "Gadabout: Inverted",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Tickled Tomato",
+      "prix": 0,
+      "image": null,
+      "type": "Topper"
+    },
+    {
+      "nom": "Elemental",
+      "prix": 0,
+      "image": null,
+      "type": "Trail"
+    },
+    {
+      "nom": "Fungi Forest",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Dark Angel",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Doublin",
+      "prix": 0,
+      "image": null,
+      "type": "Player Anthem"
+    },
+    {
+      "nom": "Dominus",
+      "prix": 0,
+      "image": null,
+      "type": "Exotic Body"
+    },
+    {
+      "nom": "Mantis",
       "prix": 0,
       "image": null,
       "type": "Import Body"
     },
     {
-      "nom": "Octane: Flametress",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Octane: Migraine",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Octane: Hakkaa",
+      "nom": "Dominus: Meka",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Road Hog XL: Tumbling Blocks",
+      "nom": "Dominus: Sovereignteeth",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Dominus: UAP",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Mantis: Widow's Web",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Masamune: Danpa",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Diestro: Comic Carrot",
+      "nom": "X-Devil: Snakeskin",
       "prix": 0,
       "image": null,
-      "type": "Decal"
-    },
-    {
-      "nom": "Octane ZSR: Funny Book",
-      "prix": 0,
-      "image": null,
-      "type": "Decal"
+      "type": "Animated Decal"
     },
     {
       "nom": "NRG",
@@ -136,12 +142,6 @@
     },
     {
       "nom": "SHOPIFY REBELLION",
-      "prix": 0,
-      "image": null,
-      "type": "2 items · 200–700 Credits each"
-    },
-    {
-      "nom": "FUT ESPORTS",
       "prix": 0,
       "image": null,
       "type": "2 items · 200–700 Credits each"
