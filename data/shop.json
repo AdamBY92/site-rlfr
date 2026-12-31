@@ -129,22 +129,22 @@
       "type": "Decal"
     },
     {
-      "nom": "NRG",
+      "nom": "Savage Spray",
       "prix": 0,
       "image": null,
-      "type": "2 items · 200–700 Credits each"
+      "type": "Limited Goal Explosion"
     },
     {
-      "nom": "GEN.G MOBIL 1",
+      "nom": "Air Strike",
       "prix": 0,
       "image": null,
-      "type": "2 items · 200–700 Credits each"
+      "type": "Black Market Goal Explosion"
     },
     {
-      "nom": "SPACESTATION GAMING",
+      "nom": "Eyescore",
       "prix": 0,
       "image": null,
-      "type": "2 items · 200–700 Credits each"
+      "type": "Goal Explosion"
     }
   ]
 }
