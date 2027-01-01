@@ -1,6 +1,6 @@
 {
-  "date_rotation": "2026-12-31T00:00:00.000Z",
-  "prochaine_rotation": "2027-01-01T00:00:00.000Z",
+  "date_rotation": "2027-01-01T00:00:00.000Z",
+  "prochaine_rotation": "2027-01-02T00:00:00.000Z",
   "items": [
     {
       "nom": "Mainframe",
@@ -15,133 +15,133 @@
       "type": "Exotic Goal Explosion"
     },
     {
-      "nom": "Craynbow",
+      "nom": "Halo: Phased",
       "prix": 0,
       "image": null,
-      "type": "Animated Decal"
+      "type": "Topper"
     },
     {
-      "nom": "Hanasha JRL",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Fire God",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Zadeh S3: Inverted",
+      "nom": "Hiro",
       "prix": 0,
       "image": null,
       "type": "Wheels"
     },
     {
-      "nom": "Mic Drop",
+      "nom": "Sweet Score",
       "prix": 0,
       "image": null,
       "type": "Goal Explosion"
     },
     {
-      "nom": "Formal Four-Fours",
-      "prix": 0,
-      "image": null,
-      "type": "Wheels"
-    },
-    {
-      "nom": "Holopoint",
+      "nom": "Draco (Fire)",
       "prix": 0,
       "image": null,
       "type": "Animated Decal"
     },
     {
-      "nom": "Sprattle",
+      "nom": "Dueling Dragons",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "Nucleon Clutch",
+      "prix": 0,
+      "image": null,
+      "type": "Wheels"
+    },
+    {
+      "nom": "Brightlight",
+      "prix": 0,
+      "image": null,
+      "type": "Animated Decal"
+    },
+    {
+      "nom": "Zero's World",
+      "prix": 0,
+      "image": null,
+      "type": "Goal Explosion"
+    },
+    {
+      "nom": "InfoSec",
       "prix": 0,
       "image": null,
       "type": "Trail"
     },
     {
-      "nom": "Laser-Light",
+      "nom": "Band Battle",
       "prix": 0,
       "image": null,
-      "type": "Goal Explosion"
+      "type": "Animated Decal"
     },
     {
-      "nom": "Pulsus",
+      "nom": "Dragon Wings: Roasted",
+      "prix": 0,
+      "image": null,
+      "type": "Topper"
+    },
+    {
+      "nom": "Ultralex: Radiant",
       "prix": 0,
       "image": null,
       "type": "Wheels"
     },
     {
-      "nom": "Lit Up",
+      "nom": "Fennec",
       "prix": 0,
       "image": null,
-      "type": "Goal Explosion"
+      "type": "Import Body"
     },
     {
-      "nom": "LUV U NEED U",
-      "prix": 0,
-      "image": null,
-      "type": "Player Anthem"
-    },
-    {
-      "nom": "Octane",
-      "prix": 0,
-      "image": null,
-      "type": "Common Body"
-    },
-    {
-      "nom": "Scarab",
+      "nom": "Aftershock",
       "prix": 0,
       "image": null,
       "type": "Very Rare Body"
     },
     {
-      "nom": "Octane: Mangaka",
+      "nom": "Fennec: Araki",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Octane: Bob's Rameness",
+      "nom": "Fennec: Tinted Formal",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Octane: Linx",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Scarab: Sea Trow",
+      "nom": "Fennec: Hardline",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Endo: MG-88",
-      "prix": 0,
-      "image": null,
-      "type": "Animated Decal"
-    },
-    {
-      "nom": "Insidio: Sticker Bomb",
+      "nom": "Aftershock: Huntress",
       "prix": 0,
       "image": null,
       "type": "Decal"
     },
     {
-      "nom": "Tunica",
+      "nom": "Jäger 619: Neo-Viral",
       "prix": 0,
       "image": null,
-      "type": "Uncommon Wheels"
+      "type": "Decal"
     },
     {
-      "nom": "A-Lister: Inverted",
+      "nom": "Breakout: Banzai Broccoli",
+      "prix": 0,
+      "image": null,
+      "type": "Decal"
+    },
+    {
+      "nom": "Zomba",
+      "prix": 0,
+      "image": null,
+      "type": "Exotic Wheels"
+    },
+    {
+      "nom": "Mandala: Infinite",
       "prix": 0,
       "image": null,
       "type": "Limited Wheels"
